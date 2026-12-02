@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.*
+# Private list of terms that must never appear in this repo. Never commit it.
+.leak-denylist
